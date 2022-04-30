@@ -51,13 +51,18 @@ It evolves into one of eight different Pokémon through various methods:
 ## Game Data
 
 ### Locations
-Insert table here
+Received at Level 20 from a person in Trovitopolis.
 
 ### Base Stats
-Insert table here
-
-### Type Effectiveness
-Insert table here
+|||
+|---------|-----------------------------------------------------------------------------|
+| HP      | ![55](https://progress-bar.dev/55/?scale=255&width=200&color=A60000&suffix) |
+| Attack  | ![55](https://progress-bar.dev/55/?scale=255&width=200&color=A60000&suffix) |
+| Defense | ![50](https://progress-bar.dev/50/?scale=255&width=200&color=A60000&suffix) |
+| Sp. Atk | ![45](https://progress-bar.dev/45/?scale=255&width=200&color=A60000&suffix) |
+| Sp. Def | ![65](https://progress-bar.dev/65/?scale=255&width=200&color=A60000&suffix) |
+| Speed   | ![55](https://progress-bar.dev/55/?scale=255&width=200&color=A60000&suffix) |
+| Total   | 325                                                                         |
 
 ### Learnset
 #### By Leveling Up
