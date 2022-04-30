@@ -33,7 +33,7 @@
 <td align="center">Medium Fast</td>
 </tr>
 <tr><th colspan="2">Pokédex Entry</th></tr>
-<td colspan="2" align="center"><pre>Its ability to evolve into many forms allows it to<br>adapt smoothly and perfectly to any environment.</pre></td>
+<td colspan="2" align="center"><pre>Its ability to<br>evolve into many<br>forms allows it to<br>adapt smoothly<br>and perfectly to<br>any environment.</pre></td>
 </table>
 
 **Eevee** (Japanese: **イーブイ** _Eievui_) is a Normal-type Pokémon introduced in Generation I. 
