@@ -32,6 +32,8 @@
 <td align="center">65</td>
 <td align="center">Medium Fast</td>
 </tr>
+<tr><th colspan="2">Pokédex Entry</th></tr>
+<td colspan="2" align="center"><pre>Its ability to evolve into many forms allows it to<br>adapt smoothly and perfectly to any environment.</pre></td>
 </table>
 
 **Eevee** (Japanese: **イーブイ** _Eievui_) is a Normal-type Pokémon introduced in Generation I. 
@@ -47,8 +49,6 @@ It evolves into one of eight different Pokémon through various methods:
 * Eevee evolves into Sylveon when exposed to a Shiny Stone.
 
 ## Game Data
-### Pokédex Entry
-> Its ability to evolve into many forms allows it to adapt smoothly and perfectly to any environment.
 
 ### Locations
 Insert table here
