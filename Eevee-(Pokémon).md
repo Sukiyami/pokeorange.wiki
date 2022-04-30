@@ -6,7 +6,7 @@
 <td colspan="2" align="center"><img src="https://user-images.githubusercontent.com/15679056/166115705-9dcc4863-d706-4d2a-af37-1a728a537132.png" alt="Normal" width="60"></td>
 <tr><th>Gender Ratio</th><th>Catch Rate</th></tr>
 <tr>
-<td>87.5% Male, 12.5% Female</td>
+<td align="center">87.5% Male<br>12.5% Female</td>
 <td align="center">45 (<span class="explain" title="When an ordinary Poké Ball is thrown at full health">6%</span>)</td>
 </tr>
 <!-- <tr>
@@ -25,7 +25,7 @@
 </table></td>
 </tr> -->
 <tr>
-<th>Base experience yield</th>
+<th>Base EXP. yield</th>
 <th>Levelling rate</th>
 </tr>
 <tr>
