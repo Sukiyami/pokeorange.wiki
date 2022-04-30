@@ -35,7 +35,7 @@
 <td colspan="2" align="center"><pre>Its ability to<br>evolve into many<br>forms allows it to<br>adapt smoothly<br>and perfectly to<br>any environment.</pre></td>
 </table>
 
-**Eevee** (Japanese: **イーブイ** _Eievui_) is a Normal-type Pokémon introduced in Generation I. 
+**Eevee** is a Normal-type Pokémon introduced in Generation I. 
 
 It evolves into one of eight different Pokémon through various methods:
 * Eevee evolves into Vaporeon when exposed to a Water Stone.
