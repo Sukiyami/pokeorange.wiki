@@ -9,7 +9,7 @@
 <td>87.5% Male, 12.5% Female</td>
 <td align="center">45 (<span class="explain" title="When an ordinary Poké Ball is thrown at full health">6%</span>)</td>
 </tr>
-<tr>
+<!-- <tr>
 <th colspan="2"><b>Breeding</b></td>
 </tr>
 <tr>
@@ -23,7 +23,7 @@
 <td align="center">35 (<span class="explain" title="If there are no other eggs in the party">8925 steps</span>)</td>
 </tr>
 </table></td>
-</tr>
+</tr> -->
 <tr>
 <th>Base experience yield</th>
 <th>Levelling rate</th>
@@ -31,24 +31,6 @@
 <tr>
 <td align="center">65</td>
 <td align="center">Medium Fast</td>
-</tr>
-<tr>
-<th colspan="2">EV Yield</th>
-</tr>
-<tr>
-<td colspan="2" align="center"><table>
-<tr>
-<td colspan="6">Total: 1</td>
-</tr>
-<tr>
-<td>0<br>HP<br></td>
-<td>0<br>Atk<br></td>
-<td>0<br>Def<br></td>
-<td>0<br>Sp.Atk<br></td>
-<td>1<br>Sp.Def<br></td>
-<td>0<br>Speed<br></td>
-</tr>
-</table></td>
 </tr>
 </table>
 
@@ -82,8 +64,5 @@ Insert table here
 Insert table here
 
 #### By TM/HM
-Insert table here
-
-#### By Breeding
 Insert table here
 
