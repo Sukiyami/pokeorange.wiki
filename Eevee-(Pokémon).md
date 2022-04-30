@@ -61,7 +61,93 @@ Insert table here
 
 ### Learnset
 #### By Levelling Up
-Insert table here
+<div class="tg-wrap"><table>
+<thead>
+  <tr>
+    <th>Level</th>
+    <th>Move</th>
+    <th>Type</th>
+    <th>Category<br></th>
+    <th>Power</th>
+    <th>Accuracy</th>
+    <th>PP</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>1</td>
+    <td>Tackle</td>
+    <td>Normal</td>
+    <td>Physical</td>
+    <td>40</td>
+    <td>100%</td>
+    <td>35</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Tail Whip</td>
+    <td>Normal</td>
+    <td>Status</td>
+    <td>—</td>
+    <td>100%</td>
+    <td>30</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Sand Attack</td>
+    <td>Ground</td>
+    <td>Status</td>
+    <td>—</td>
+    <td>100%</td>
+    <td>15</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>Growl</td>
+    <td>Normal</td>
+    <td>Status</td>
+    <td>—</td>
+    <td>100%</td>
+    <td>40</td>
+  </tr>
+  <tr>
+    <td>23</td>
+    <td>Quick Attack</td>
+    <td>Normal</td>
+    <td>Physical</td>
+    <td>40</td>
+    <td>100%</td>
+    <td>30</td>
+  </tr>
+  <tr>
+    <td>30</td>
+    <td>Bite</td>
+    <td>Dark</td>
+    <td>Physical</td>
+    <td>60</td>
+    <td>100%</td>
+    <td>25</td>
+  </tr>
+  <tr>
+    <td>36</td>
+    <td>Baton Pass</td>
+    <td>Normal</td>
+    <td>Status</td>
+    <td>—</td>
+    <td>100%</td>
+    <td>40</td>
+  </tr>
+  <tr>
+    <td>42</td>
+    <td>Take Down</td>
+    <td>Normal</td>
+    <td>Physical</td>
+    <td>90</td>
+    <td>85%</td>
+    <td>20</td>
+  </tr>
+</tbody>
+</table></div>
 
 #### By TM/HM
 Insert table here
