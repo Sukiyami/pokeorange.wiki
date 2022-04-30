@@ -66,7 +66,7 @@ Received at Level 20 from a person in Trovitopolis.
 
 ### Learnset
 #### By Leveling Up
-<div class="tg-wrap" align="justify"><table>
+<div class="tg-wrap"><table>
 <thead>
   <tr>
     <th>Level</th>
@@ -156,16 +156,18 @@ Received at Level 20 from a person in Trovitopolis.
 
 #### By TM/HM
 <div class="tg-wrap"><table>
-<tbody>
+<thead>
   <tr>
-    <td>TM</td>
-    <td>Move</td>
-    <td>Type</td>
-    <td>Cat.</td>
-    <td>Pwr.</td>
-    <td>Acc.</td>
-    <td>PP</td>
+    <th>Level</th>
+    <th>Move</th>
+    <th>Type</th>
+    <th>Cat.</th>
+    <th>Pwr.</th>
+    <th>Acc.</th>
+    <th>PP</th>
   </tr>
+</thead>
+<tbody>
   <tr>
     <td></td>
     <td>Toxic</td>
