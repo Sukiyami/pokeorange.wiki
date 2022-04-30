@@ -26,7 +26,7 @@
 </tr> -->
 <tr>
 <th>Base EXP. yield</th>
-<th>Levelling rate</th>
+<th>Leveling rate</th>
 </tr>
 <tr>
 <td align="center">65</td>
@@ -60,7 +60,7 @@ Insert table here
 Insert table here
 
 ### Learnset
-#### By Levelling Up
+#### By Leveling Up
 <div class="tg-wrap"><table>
 <thead>
   <tr>
