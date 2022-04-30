@@ -66,22 +66,22 @@ Received at Level 20 from a person in Trovitopolis.
 
 ### Learnset
 #### By Leveling Up
-<div class="tg-wrap"><table>
+<div class="tg-wrap" align="justify"><table>
 <thead>
   <tr>
     <th>Level</th>
     <th>Move</th>
     <th>Type</th>
-    <th>Category<br></th>
-    <th>Power</th>
-    <th>Accuracy</th>
+    <th>Cat.</th>
+    <th>Pwr.</th>
+    <th>Acc.</th>
     <th>PP</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>1</td>
-    <td>Tackle</td>
+    <td><b>Tackle</b></td>
     <td>Normal</td>
     <td>Physical</td>
     <td>40</td>
@@ -117,7 +117,7 @@ Received at Level 20 from a person in Trovitopolis.
   </tr>
   <tr>
     <td>23</td>
-    <td>Quick Attack</td>
+    <td><b>Quick Attack</b></td>
     <td>Normal</td>
     <td>Physical</td>
     <td>40</td>
@@ -126,7 +126,7 @@ Received at Level 20 from a person in Trovitopolis.
   </tr>
   <tr>
     <td>30</td>
-    <td>Bite</td>
+    <td><i>Bite</i></td>
     <td>Dark</td>
     <td>Physical</td>
     <td>60</td>
@@ -144,7 +144,7 @@ Received at Level 20 from a person in Trovitopolis.
   </tr>
   <tr>
     <td>42</td>
-    <td>Take Down</td>
+    <td><b>Take Down</b></td>
     <td>Normal</td>
     <td>Physical</td>
     <td>90</td>
@@ -155,5 +155,179 @@ Received at Level 20 from a person in Trovitopolis.
 </table></div>
 
 #### By TM/HM
-Insert table here
+<div class="tg-wrap"><table>
+<tbody>
+  <tr>
+    <td>TM</td>
+    <td>Move</td>
+    <td>Type</td>
+    <td>Cat.</td>
+    <td>Pwr.</td>
+    <td>Acc.</td>
+    <td>PP</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Toxic</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Sunny Day</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Protect</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Rain Dance</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Iron Tail</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Return</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Dig</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Shadow Ball</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Double Team</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Facade</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Rest</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Headbutt</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Body Slam</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Substitute</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Endure</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Swagger</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Sleep Talk</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Attract</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</tbody>
+</table></div>
 
