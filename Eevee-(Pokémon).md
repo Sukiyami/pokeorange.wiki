@@ -1,4 +1,4 @@
-<div align="right"><details open><summary>Click to Hide</summary><table align="right">
+<div align="right"><details open><summary>Click to hide/show</summary><table align="right">
 <tr><td colspan="2" align="center"><b>Eevee</b><br><i>Evolution Pokémon</i></td></tr>
 <tr><th colspan="2"><img src="https://archives.bulbagarden.net/media/upload/thumb/e/e2/133Eevee.png/250px-133Eevee.png"></th></tr>
 <tr><th colspan="2">Type</th></tr>
