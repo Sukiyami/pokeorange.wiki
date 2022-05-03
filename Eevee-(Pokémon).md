@@ -1,4 +1,4 @@
-<table align="right">
+<div align="right"><details open><summary>Click to Hide</summary><table align="right">
 <tr><td colspan="2" align="center"><b>Eevee</b><br><i>Evolution Pokémon</i></td></tr>
 <tr><th colspan="2"><img src="https://archives.bulbagarden.net/media/upload/thumb/e/e2/133Eevee.png/250px-133Eevee.png"></th></tr>
 <tr><th colspan="2">Type</th></tr>
@@ -33,7 +33,7 @@
 </tr>
 <tr><th colspan="2">Pokédex Entry</th></tr>
 <td colspan="2" align="center"><pre>Its ability to<br>evolve into many<br>forms allows it to<br>adapt smoothly<br>and perfectly to<br>any environment.</pre></td>
-</table>
+</table></details></div>
 
 **Eevee** is a Normal-type Pokémon introduced in Generation I. 
 
@@ -331,4 +331,3 @@ Received at Level 20 from a person in Trovitopolis.
   </tr>
 </tbody>
 </table></div>
-
